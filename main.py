@@ -14,7 +14,7 @@ y_centered = 2 * x_centered + 3 + noise_centered
 
 # Generate non-centered data
 x_noncentered = np.random.randn(100) * 2 + 10  # Mean=10, std=2
-x_noncentered = (x_noncentered - np.mean(x_noncentered)) / np.std(x_noncentered)  # Standardize
+x_noncentered = (x_noncentered - np.mean(x_noncentered)) / np.std(x_noncentered) + 2 # Standardize
 X_noncentered = np.column_stack([np.ones_like(x_noncentered), x_noncentered])
 noise_noncentered = np.random.randn(100) * 2
 y_noncentered = 2 * x_noncentered + 3 + noise_noncentered
